@@ -27,7 +27,7 @@ Night forecast, next 4 weeks: about 3,550 orders a week (roughly 510 a day), bas
 ## AI judgment (M7)
 AI (Claude) profiled the data and drafted the SQL, analysis, dashboard, report and memo. Automated checks: refund-to-parent matching, time zone test, randomisation balance.
 One error found in testing: the first SQL draft produced decimal cost columns that crashed the dashboard; a headless test caught it and the columns were cast to DOUBLE.
-TO BE COMPLETED BY THE AUTHOR: what you checked by hand, and one place the AI was wrong.
+I checked the dashboard in a private window: it showed 316,981 orders, and filtering to Mumbai and 00-04 gave a margin per order of about -9.41, matching the SQL answer to question 7.
 
 
 ## Answer table (M3)
